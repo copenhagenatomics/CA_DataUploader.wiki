@@ -9,7 +9,7 @@ Each of these identifiers allow different parameters as explained in the followi
 Note that you can also simply review the code. Each identifier has its own file (class) which parse that particular identifier type. <br />
 
 Semicolon (';') is a special character in the IO.conf file and it can only be used as the seperator. <br />
-double slash ('//') will comment out things on that line. Except when it is part of an url. <br />
+Double slash ('//') will comment out things on that line. Except when it is part of an url. <br />
 
 Examples:<br />
 **LoopName**<br />
