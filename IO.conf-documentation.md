@@ -34,6 +34,10 @@ double slash ('//') will comment out things on that line. Except when it is part
 `4. parameter is the port number on the device, which control the valve.`<br />
   
 
+`**TypeK**`<br />
+`2. parameter is the prefix name of the thermocouple data in the webchart`<br />
+`3. parameter is the name of the device, which collect date from the thermocouple .`<br />
+`4. parameter is the port number on the device, which collect date from the valve.`<br />
 
 
 Check the code here:<br />
