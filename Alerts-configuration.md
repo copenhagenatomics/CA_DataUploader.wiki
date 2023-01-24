@@ -33,6 +33,6 @@ When the condition stops being met we assume the situation has been resolved. If
 Currently the alerts condition is limited to the simple condition described earlier. If you need to use a more complex expression, you can combine the alert with a math expression like this:
 
 ```
-Math;HeatersOverheatedCondition;Heater1 > 500 || Heater2 > 500 || Heater3 > 500 || Heater4 > 500 || Heater5 > 500`
+Math;HeatersOverheatedCondition;Heater1 > 500 || Heater2 > 500 || Heater3 > 500 || Heater4 > 500 || Heater5 > 500
 Alert;HeatersOverheated;HeatersOverheatedCondition > 0;oven off
 ```
