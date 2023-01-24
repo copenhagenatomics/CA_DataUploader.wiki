@@ -28,7 +28,7 @@ The current alert design considers that it is enough to notify once when the ale
 
 When the condition stops being met we assume the situation has been resolved. If the condition is met again later, this is considered a new event and the alert triggers again. However, this could result in the alert triggering hundreds of times in a short time if a sensor value keeps crossing the boundary of the alert condition. This is where rate minutes come into play so that the system waits some time before the next trigger. By default the system waits 30 minutes, but this can be either too short or too long depending on the nature of the alert being configured.
 
-## alerts with more complex expressions
+## alerts with complex expressions
 
 Currently the alerts condition is limited to the simple condition described earlier. If you need to use a more complex expression, you can combine the alert with a math expression like this:
 
