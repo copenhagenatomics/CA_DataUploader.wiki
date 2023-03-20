@@ -28,14 +28,14 @@ Examples:<br />
 `3. parameter is the name of the device. This is a name that you choose. `<br />
 `4. parameter is the baud rate. But is optional. `<br />
 
-**Valve**<br />
-`2. parameter is the prefix name of the valve data in the webchart`<br />
-`3. parameter is the name of the device, which control the valve.`<br />
-`4. parameter is the port number on the device, which control the valve.`<br />
-  
-
 **TypeK**<br />
-`2. parameter is the prefix name of the thermocouple data in the webchart`<br />
+`2. parameter is the prefix name of the typek thermocouple data in the webchart`<br />
+`3. parameter is the name of the device, which collect date from the thermocouple .`<br />
+`4. parameter is the port number on the device, which collect date from the valve.`<br />
+
+
+**TypeJ**<br />
+`2. parameter is the prefix name of the typej thermocouple data in the webchart`<br />
 `3. parameter is the name of the device, which collect date from the thermocouple .`<br />
 `4. parameter is the port number on the device, which collect date from the valve.`<br />
 
