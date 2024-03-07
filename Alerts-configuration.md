@@ -1,6 +1,6 @@
 Alerts allow you to be notified when an important event has occurred. The system adds an Alarm entry in the event log and sends an email that the alert has been triggered. Like any other event, the alarm is also shown as a dotted vertical line in the system plot.
 
-The IO.conf line for an alert uses the following syntax: `Alert;Name;condition;rateMinutes;command`
+The IO.conf line for an alert uses the following syntax: `Alert; Name; condition; [rateMinutes]; [command]`
 
 * Name: the name is the first the user will see in the message when the alert triggers, so choose a name that helps to easily identify the situation for the user.
 * Condition: the alert triggers when this condition is met. The condition must use the following syntax: `field comparison value`:
@@ -18,9 +18,9 @@ The IO.conf line for an alert uses the following syntax: `Alert;Name;condition;r
 
 Examples:
 ```
-Alert;HeaterOverheated;Heater1 > 500
-Alert;HeaterOverheated;Heater1 > 500;emergencyshutdown
-Alert;HeaterOverheated;Heater1 > 500;oven off
+Alert; HeaterOverheated; Heater1 > 500
+Alert; HeaterOverheated; Heater1 > 500; emergencyshutdown
+Alert; HeaterOverheated; Heater1 > 500; oven off
 ```
 ## When do alerts trigger again and relation to Rate minutes
 
@@ -33,6 +33,6 @@ When the condition stops being met we assume the situation has been resolved. If
 Currently the alerts condition is limited to the simple condition described earlier. If you need to use a more complex expression, you can combine the alert with a math expression like this:
 
 ```
-Math;HeatersOverheatedCondition;Heater1 > 500 || Heater2 > 500 || Heater3 > 500 || Heater4 > 500 || Heater5 > 500
-Alert;HeatersOverheated;HeatersOverheatedCondition > 0;oven off
+Math; HeatersOverheatedCondition; Heater1 > 500 || Heater2 > 500 || Heater3 > 500 || Heater4 > 500 || Heater5 > 500
+Alert; HeatersOverheated; HeatersOverheatedCondition > 0; oven off
 ```
